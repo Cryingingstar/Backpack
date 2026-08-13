@@ -1,0 +1,165 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1975f1dc4fc939f40b890430debd7194, type: 3}
+  m_Name: InventoryDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryDatabase
+  Items:
+  - Id: 0
+    Name: Award
+    Category: 4
+    Icon: {fileID: 21300000, guid: 282549275c8cbfd419616c2926a45f22, type: 3}
+    Description: 0
+  - Id: 1
+    Name: Book
+    Category: 1
+    Icon: {fileID: 21300000, guid: f44eab2159789a940aedc73139f8d461, type: 3}
+    Description: 1
+  - Id: 2
+    Name: Bow
+    Category: 1
+    Icon: {fileID: 21300000, guid: cd9c592f6fa11a24ab609d606e9ff3ee, type: 3}
+    Description: 2
+  - Id: 3
+    Name: Campfire
+    Category: 4
+    Icon: {fileID: 21300000, guid: 4bfbb858c3bfc3a42a99156a5c646fb9, type: 3}
+    Description: 3
+  - Id: 4
+    Name: Character
+    Category: 4
+    Icon: {fileID: 21300000, guid: 814c59ee3040c0e4ebc16810918be347, type: 3}
+    Description: 4
+  - Id: 5
+    Name: Chess
+    Category: 3
+    Icon: {fileID: 21300000, guid: 51a099b7abb390d41a163fdd1471bebd, type: 3}
+    Description: 5
+  - Id: 6
+    Name: Crown
+    Category: 3
+    Icon: {fileID: 21300000, guid: 3a7f103053cca364b87a84ba80c0d9d8, type: 3}
+    Description: 6
+  - Id: 7
+    Name: Dice
+    Category: 4
+    Icon: {fileID: 21300000, guid: 808cb8ac66d09a949ba1eb62ddb1e015, type: 3}
+    Description: 7
+  - Id: 8
+    Name: Exploding
+    Category: 2
+    Icon: {fileID: 21300000, guid: 5f5f02c727a89324a9578e191dc223ec, type: 3}
+    Description: 8
+  - Id: 9
+    Name: Fire
+    Category: 2
+    Icon: {fileID: 21300000, guid: b5cd90e127986b248b6482fbacaf374b, type: 3}
+    Description: 9
+  - Id: 10
+    Name: Flag
+    Category: 2
+    Icon: {fileID: 21300000, guid: 235e5099d97f2c443b7cc8efba052a94, type: 3}
+    Description: 10
+  - Id: 11
+    Name: Flask
+    Category: 3
+    Icon: {fileID: 21300000, guid: bb29008da4dd5e049a1619ee6edc291a, type: 3}
+    Description: 11
+  - Id: 12
+    Name: Hexagon
+    Category: 4
+    Icon: {fileID: 21300000, guid: 815905ddb41369846958e3e78ba42759, type: 3}
+    Description: 12
+  - Id: 13
+    Name: Hourglass
+    Category: 3
+    Icon: {fileID: 21300000, guid: a4180f96010dfdc44a7dd7d49785d456, type: 3}
+    Description: 13
+  - Id: 14
+    Name: Lock
+    Category: 2
+    Icon: {fileID: 21300000, guid: c6d7e86693785c24095ccfbc19151e25, type: 3}
+    Description: 14
+  - Id: 15
+    Name: Notepad
+    Category: 1
+    Icon: {fileID: 21300000, guid: b2af0ab1878f1f6428da5d85b5782ef0, type: 3}
+    Description: 15
+  - Id: 16
+    Name: Pouch
+    Category: 3
+    Icon: {fileID: 21300000, guid: 6bece71a643ea6340b05d13ec77a806f, type: 3}
+    Description: 16
+  - Id: 17
+    Name: Puzzle
+    Category: 3
+    Icon: {fileID: 21300000, guid: 690b1ef93ca3b854fa1902e21b586889, type: 3}
+    Description: 17
+  - Id: 18
+    Name: Apple
+    Category: 2
+    Icon: {fileID: 21300000, guid: a9101759f2152f245a6af11fe76e5763, type: 3}
+    Description: 18
+  - Id: 19
+    Name: Iron
+    Category: 2
+    Icon: {fileID: 21300000, guid: f99bcd2de2c97cd44a5a16a8dd81f0b7, type: 3}
+    Description: 19
+  - Id: 20
+    Name: Lumber
+    Category: 2
+    Icon: {fileID: 21300000, guid: fe366b79789c46143bde2305369199a8, type: 3}
+    Description: 20
+  - Id: 21
+    Name: Wheat
+    Category: 2
+    Icon: {fileID: 21300000, guid: 1483696538de0034d951df52b3db9798, type: 3}
+    Description: 21
+  - Id: 22
+    Name: Shield
+    Category: 1
+    Icon: {fileID: 21300000, guid: 107dff8b5cd9ad64c8c75f150fb2c3cc, type: 3}
+    Description: 22
+  - Id: 23
+    Name: Skull
+    Category: 3
+    Icon: {fileID: 21300000, guid: 8e9997883769293459bfa8d8fef9d68f, type: 3}
+    Description: 23
+  - Id: 24
+    Name: Spinner
+    Category: 4
+    Icon: {fileID: 21300000, guid: d306887941c624540a4be6e67b247b4d, type: 3}
+    Description: 24
+  - Id: 25
+    Name: Club
+    Category: 2
+    Icon: {fileID: 21300000, guid: 224a427b1ebef8742b06107b34d80f9d, type: 3}
+    Description: 25
+  - Id: 26
+    Name: Diamond
+    Category: 2
+    Icon: {fileID: 21300000, guid: afa48b9834b91f24dadf23e8c2f2e9ff, type: 3}
+    Description: 26
+  - Id: 27
+    Name: Heart
+    Category: 2
+    Icon: {fileID: 21300000, guid: 7edbc4988559c5748aa1fc18dbf15352, type: 3}
+    Description: 27
+  - Id: 28
+    Name: Spade
+    Category: 2
+    Icon: {fileID: 21300000, guid: d1aed4f8d74003c439308595ea0afb36, type: 3}
+    Description: 28
+  - Id: 29
+    Name: Sword
+    Category: 1
+    Icon: {fileID: 21300000, guid: 876bd5c89e3d51e47a1a5219c0e145d0, type: 3}
+    Description: 29
